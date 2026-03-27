@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --admin-bg: #0f1117;
+  --admin-surface: #1a1d27;
+  --admin-card: #20243a;
+  --admin-accent: #f5a623;
+  --admin-accent2: #e74c3c;
+  --admin-text: #e8eaf0;
+  --admin-muted: #8890a4;
+  --admin-border: #2c3050;
+
+  --user-bg: #f7f5f0;
+  --user-surface: #ffffff;
+  --user-card: #fefefe;
+  --user-accent: #2d5016;
+  --user-accent2: #8b4513;
+  --user-text: #1a1a1a;
+  --user-muted: #6b7280;
+  --user-border: #e5e2d9;
+  --user-gold: #c9a84c;
+}
+
+body { font-family: 'DM Sans', sans-serif; }
+
+/* SCROLLBAR */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #444; border-radius: 3px; }
